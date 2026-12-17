@@ -293,7 +293,7 @@
 
     .projects {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 18px;
     }
 
@@ -354,27 +354,6 @@
       color: #fff;
     }
 
-    .subhead {
-      margin: 56px 0 18px;
-      font-size: 0.77rem;
-      font-weight: 800;
-      letter-spacing: 0.13em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    .projects.compact {
-      grid-template-columns: repeat(4, 1fr);
-    }
-
-    .projects.compact .project {
-      min-height: 230px;
-      padding: 22px;
-    }
-
-    .projects.compact .project h3 {
-      font-size: 1.2rem;
-    }
 
     .project-type {
       text-transform: uppercase;
@@ -495,10 +474,6 @@
         font-size: clamp(3rem, 7vw, 5rem);
       }
 
-      .projects.compact {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
     }
 
     /* =========================
@@ -530,13 +505,11 @@
         height: 290px;
       }
 
-      .projects,
-      .projects.compact {
+      .projects {
         grid-template-columns: 1fr;
       }
 
-      .project,
-      .projects.compact .project {
+      .project {
         min-height: 0;
       }
 
@@ -962,37 +935,7 @@
           </article>
 
 
-        </div>
-
-
-        <div class="subhead">
-          More projects
-        </div>
-
-
-        <div class="projects compact">
-
-
-          <article class="project">
-
-            <div class="project-type">
-              Python · MySQL · HTML
-            </div>
-
-            <h3>
-              Billing System Management
-            </h3>
-
-            <p>
-              A billing and purchase-tracking system with invoice
-              generation, structured MySQL storage, and a streamlined
-              web interface.
-            </p>
-
-          </article>
-
-
-          <article class="project sand">
+          <article class="project lilac">
 
             <div class="project-type">
               Python · Pandas · Scikit-learn
@@ -1006,44 +949,6 @@
               A personalised recommendation engine using collaborative
               and content-based filtering, preprocessing, and similarity
               analysis.
-            </p>
-
-          </article>
-
-
-          <article class="project sky">
-
-            <div class="project-type">
-              Python · Flask · Computer Vision
-            </div>
-
-            <h3>
-              AI Voice Assistant
-            </h3>
-
-            <p>
-              A voice assistant with face-recognition login,
-              speech-to-text commands, task automation, and mobile
-              control through a Flask API.
-            </p>
-
-          </article>
-
-
-          <article class="project lilac">
-
-            <div class="project-type">
-              Python · SQL · Flask/Django
-            </div>
-
-            <h3>
-              HomeMix Inventory System
-            </h3>
-
-            <p>
-              An inventory and order-management system with real-time
-              reporting, secure role-based access, stock tracking,
-              and CRUD workflows.
             </p>
 
           </article>
