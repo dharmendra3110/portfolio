@@ -10,6 +10,18 @@
 
   <title>Dharmendra Singh | Portfolio</title>
 
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2311251f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-weight='800' font-size='30' fill='%23f7f6f1'%3EDS%3Ctspan fill='%2337b68c'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E" />
+
+  <!-- Link previews (LinkedIn, WhatsApp, X, etc.) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dharmendra Singh | Portfolio" />
+  <meta property="og:description"
+    content="Computer Science (Data Science) student building AI, data, and full-stack applications." />
+  <meta property="og:url" content="https://dharmendra3110.github.io/portfolio/" />
+  <meta property="og:image" content="https://dharmendra3110.github.io/portfolio/profile.jpeg" />
+  <meta name="twitter:card" content="summary" />
+
   <style>
 
     :root {
@@ -301,23 +313,67 @@
       transition: transform 0.2s;
     }
 
-    .project:nth-child(2) {
+    .project.sand {
       background: #eee8d6;
       border-color: #e2dac4;
     }
 
-    .project:nth-child(3) {
+    .project.sky {
       background: #dde9eb;
       border-color: #cddcdf;
     }
 
-    .project:nth-child(4) {
+    .project.lilac {
       background: #e8e0eb;
       border-color: #dcd1e0;
     }
 
     .project:hover {
       transform: translateY(-5px);
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .project-links a {
+      padding: 6px 12px;
+      border-radius: 99px;
+      border: 1px solid rgba(17, 37, 31, 0.25);
+      font-size: 0.8rem;
+      font-weight: 700;
+      transition: 0.2s ease;
+    }
+
+    .project-links a:hover {
+      background: var(--dark);
+      border-color: var(--dark);
+      color: #fff;
+    }
+
+    .subhead {
+      margin: 56px 0 18px;
+      font-size: 0.77rem;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .projects.compact {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .projects.compact .project {
+      min-height: 230px;
+      padding: 22px;
+    }
+
+    .projects.compact .project h3 {
+      font-size: 1.2rem;
     }
 
     .project-type {
@@ -439,6 +495,10 @@
         font-size: clamp(3rem, 7vw, 5rem);
       }
 
+      .projects.compact {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
     }
 
     /* =========================
@@ -448,7 +508,8 @@
     @media (max-width: 720px) {
 
       .links {
-        display: none;
+        gap: 16px;
+        font-size: 0.85rem;
       }
 
       .hero,
@@ -469,8 +530,14 @@
         height: 290px;
       }
 
-      .projects {
+      .projects,
+      .projects.compact {
         grid-template-columns: 1fr;
+      }
+
+      .project,
+      .projects.compact .project {
+        min-height: 0;
       }
 
       .role {
@@ -505,6 +572,11 @@
       .portrait {
         width: 200px;
         height: 265px;
+      }
+
+      .links {
+        gap: 12px;
+        font-size: 0.8rem;
       }
 
     }
@@ -740,7 +812,17 @@
 
           <span class="tag">MongoDB</span>
 
+          <span class="tag">React</span>
+
+          <span class="tag">Node.js · Express</span>
+
+          <span class="tag">FastAPI</span>
+
           <span class="tag">Machine Learning</span>
+
+          <span class="tag">Deep Learning</span>
+
+          <span class="tag">NLP</span>
 
           <span class="tag">Pandas · NumPy</span>
 
@@ -753,6 +835,8 @@
           <span class="tag">Flask</span>
 
           <span class="tag">Django</span>
+
+          <span class="tag">Docker</span>
 
           <span class="tag">Git & GitHub</span>
 
@@ -793,6 +877,105 @@
           <article class="project">
 
             <div class="project-type">
+              Python · FastAPI · React · Deep Learning
+            </div>
+
+            <h3>
+              CareBot AI
+            </h3>
+
+            <p>
+              A healthcare assistant that predicts likely conditions
+              from symptoms (61 conditions, 94% top-3 accuracy), asks
+              smart follow-up questions through a chatbot, classifies
+              skin conditions from photos with a CNN, and finds nearby
+              hospitals.
+            </p>
+
+            <div class="project-links">
+              <a
+                href="https://github.com/dharmendra3110/CareBot-AI"
+                target="_blank"
+                rel="noreferrer">
+                GitHub ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <article class="project sand">
+
+            <div class="project-type">
+              React · Node.js · Express · MongoDB
+            </div>
+
+            <h3>
+              Smart Assignment &amp; Feedback System
+            </h3>
+
+            <p>
+              A platform for teachers and students to manage
+              assignments, file submissions, tests, per-question
+              grading with feedback, and an anonymous doubt forum,
+              secured with JWT role-based access.
+            </p>
+
+            <div class="project-links">
+              <a
+                href="https://github.com/dharmendra3110/Smart-Assignment-and-Feedback-Management-System"
+                target="_blank"
+                rel="noreferrer">
+                GitHub ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <article class="project sky">
+
+            <div class="project-type">
+              Python · Pandas · Scikit-learn · Seaborn
+            </div>
+
+            <h3>
+              Data Science Case Studies
+            </h3>
+
+            <p>
+              Six internship projects: Netflix content trends, EV
+              sales in India, coffee sales, drug-review association
+              rules, Instagram fake-account detection, and
+              cyber-attack classification.
+            </p>
+
+            <div class="project-links">
+              <a
+                href="https://github.com/dharmendra3110/data-Science-project"
+                target="_blank"
+                rel="noreferrer">
+                GitHub ↗
+              </a>
+            </div>
+
+          </article>
+
+
+        </div>
+
+
+        <div class="subhead">
+          More projects
+        </div>
+
+
+        <div class="projects compact">
+
+
+          <article class="project">
+
+            <div class="project-type">
               Python · MySQL · HTML
             </div>
 
@@ -809,7 +992,7 @@
           </article>
 
 
-          <article class="project">
+          <article class="project sand">
 
             <div class="project-type">
               Python · Pandas · Scikit-learn
@@ -828,7 +1011,7 @@
           </article>
 
 
-          <article class="project">
+          <article class="project sky">
 
             <div class="project-type">
               Python · Flask · Computer Vision
@@ -847,7 +1030,7 @@
           </article>
 
 
-          <article class="project">
+          <article class="project lilac">
 
             <div class="project-type">
               Python · SQL · Flask/Django
